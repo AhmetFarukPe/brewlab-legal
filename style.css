@@ -41,3 +41,20 @@ th { color: var(--muted); font-weight: 600; }
 .wrap { overflow-x: auto; }
 nav a { margin-right: 16px; }
 footer { margin-top: 48px; color: var(--muted); font-size: 14px; border-top: 1px solid var(--line); padding-top: 18px; }
+/* The new-password page. */
+main.narrow { max-width: 440px; }
+[hidden] { display: none !important; }
+form label { display: block; margin: 14px 0 6px; font-size: 14px; color: var(--muted); }
+form label:first-child { margin-top: 0; }
+form input[type="password"], form input[type="text"] {
+  width: 100%; padding: 13px 14px; font: inherit; color: var(--text);
+  background: rgba(255, 255, 255, 0.05); border: 1px solid var(--line); border-radius: 12px;
+}
+form input:focus-visible, form button:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
+form .show { display: flex; gap: 8px; align-items: center; color: var(--text); }
+form button {
+  width: 100%; margin-top: 8px; padding: 14px; font: inherit; font-weight: 700; color: #14100b;
+  background: var(--gold); border: 0; border-radius: 14px; cursor: pointer;
+}
+form button:disabled { opacity: 0.6; cursor: default; }
+.error { min-height: 1.65em; margin: 10px 0 4px; color: #ff9a8f; font-size: 14px; }
